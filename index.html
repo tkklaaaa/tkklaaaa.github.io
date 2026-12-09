@@ -1,208 +1,593 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
-    
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            background-color: #f4f4f4;
-            color: #333;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            max-width: 900px;
-            margin: 20px auto; /* เว้นขอบ และจัดกลาง */
-            padding: 25px;
-            background-color: #ffffff;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        img.profile-pic {
-            width: 150px;
-            border-radius: 50%;
-            border: 1px solid #4dabf7;
-            margin-bottom: 20px;
-        }
-        img.pic {
-            width: 500px;
-            border-radius: 1%;
-            border: 1px solid #4dabf7;
-            margin-bottom: 5px;
-        }
-        header {
-            text-align: center;
-            padding: 20px 0;
-            background-color: #58569e;
-            color: #fff;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.5em;
-        }
-        header p {
-            font-size: 1.2em;
-            color: #ccc;
-        }
-        section {
-            margin-bottom: 30px; /* เว้นระยะห่างระหว่างข้อ */
-        }
-        h2 {
-            color: #333;
-            border-bottom: 2px solid #eee; /* เส้นใต้หัวข้อ */
-            padding-bottom: 10px;
-        }
-        h3 {
-            color: #555;
-        }
-        ul {
-            list-style-type: disc; /* หัวข้อย่อย */
-            padding-left: 20px;
-        }
-        .project {
-            margin-bottom: 20px;
-        }
-        .project h4 {
-            margin: 0 0 5px 0;
-            font-size: 1.2em;
-        }
-        a {
-            color: #007BFF; /* สีลิงก์ */
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        footer {
-            text-align: center;
-            margin-top: 20px;
-            padding: 20px;
-            background-color: #333;
-            color: #fff;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phacharaphol Chonpratan (พชรพล ชนประทาน) | Software Developer</title>
+  <meta name="description" content="Portfolio of Phacharaphol Chonpratan (พชรพล ชนประทาน / tkklaaaa), Computer Science student & Full-Stack Software Developer building web applications with React, Next.js, Node.js, TypeScript, and MySQL.">
+  <meta name="author" content="Phacharaphol Chonpratan">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Phacharaphol Chonpratan (พชรพล ชนประทาน) | Software Developer">
+  <meta property="og:description" content="Computer Science student & Software Developer Intern Candidate specializing in Full-Stack Web Development with React, Next.js, Node.js, and MySQL.">
+  <meta property="og:image" content="./assets/images/03_02.jpg">
+  <meta property="og:url" content="https://tkklaaaa.github.io/">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css">
 </head>
+
 <body>
+  <!-- Subtle ambient cool-blue background glow -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+  </div>
 
-    <header>
-        <h1>นายพชรพล ชนประทาน</h1>
-        <p>นักศึกษาสาขาวิทยาการคอมพิวเตอร์ สนใจพัฒนาเว็บและระบบฐานข้อมูล</p>
-    </header>
+  <main class="layout">
 
-    <div class="container">
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar glass-card" data-sidebar>
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src="./assets/images/03_02.jpg" alt="Phacharaphol Chonpratan" width="120" height="120" loading="eager">
+          <span class="status-dot" title="Open for Internship"></span>
+        </figure>
 
-        <section id="intro">
-            <img src="03_02.jpg" alt="รูปโปรไฟล์" class="profile-pic">
-            <h2>1. แนะนำตัว (Introduction / Profile)</h2>
-            <p>
-                สวัสดีครับ ผม นายพชรพล นักศึกษาปี 2 คณะวิทยาศาสตร์ สาขาวิทยาการคอมพิวเตอร์ 
-                ปัจจุบันกำลังมุ่งเน้นการเรียนรู้ด้าน AI และ Data Science เพื่อพัฒนาทักษะในการวิเคราะห์ข้อมูลและการเขียนโปรแกรม
-            </p>
+        <div class="info-content">
+          <h1 class="name" data-i18n="profile.name">Phacharaphol Chonpratan</h1>
+          <p class="role-badge" data-i18n="profile.role">Software Developer (Intern)</p>
+          <p class="gpa-pill">
+            <ion-icon name="school-outline"></ion-icon>
+            <span data-i18n="profile.uni">CS @ UDRU · GPA 3.77</span>
+          </p>
+        </div>
+
+        <button class="info-more-btn" data-sidebar-btn aria-expanded="false">
+          <span data-i18n="sidebar.showContacts">Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+
+      <div class="sidebar-more">
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title" data-i18n="sidebar.email">Email</p>
+              <a href="mailto:phacharaphol09052548@gmail.com" class="contact-link">phacharaphol09052548@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="call-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title" data-i18n="sidebar.phone">Phone</p>
+              <a href="tel:+66952826747" class="contact-link">095-282-6747</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title" data-i18n="sidebar.location">Location</p>
+              <address class="contact-value" data-i18n="profile.location">Phon Phisai, Nong Khai</address>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="language-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title" data-i18n="sidebar.languages">Languages</p>
+              <p class="contact-value" data-i18n="profile.languages">Thai (Native), English (B1)</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="https://github.com/tkklaaaa" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+          <li class="social-item">
+            <a href="https://www.facebook.com/phacharaphol.kla" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+          <li class="social-item">
+            <a href="mailto:phacharaphol09052548@gmail.com" class="social-link" aria-label="Email">
+              <ion-icon name="mail"></ion-icon>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div class="main-content glass-card">
+
+      <!-- NAVBAR -->
+      <nav class="navbar" aria-label="Primary Navigation">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link data-nav-target="about" data-i18n="nav.about">About</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-nav-target="resume" data-i18n="nav.resume">Resume</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-nav-target="portfolio" data-i18n="nav.portfolio">Portfolio</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-nav-target="contact" data-i18n="nav.contact">Contact</button>
+          </li>
+        </ul>
+
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button class="lang-btn active" data-lang-btn="en">EN</button>
+          <button class="lang-btn" data-lang-btn="th">TH</button>
+        </div>
+      </nav>
+
+      <!-- ==================== ABOUT ==================== -->
+      <article class="page active" data-page="about">
+        <header class="page-header">
+          <h2 class="h2 article-title" data-i18n="about.title">About Me</h2>
+        </header>
+
+        <section class="about-text">
+          <p data-i18n="about.intro1">
+            Third-year Computer Science student at Udon Thani Rajabhat University (GPA 3.77), seeking a Software Engineering internship. Experienced in building full-stack web applications with React, Next.js, Node.js (Express), and MySQL.
+          </p>
+          <p data-i18n="about.intro2">
+            Passionate about clean architecture, role-based security, data visualization, and containerization with Docker—ready to learn and collaborate professionally with an engineering team.
+          </p>
         </section>
 
-        <section id="skills">
-            <h2>2. ทักษะ (Skills)</h2>
-            
-            <h3>Programming</h3>
-            <ul>
-                <li>C</li>
-                <li>Python</li>
-                <li>Java</li>
-                <li>HTML/CSS</li>
-            </ul>
+        <!-- What I'm Doing -->
+        <section class="section-block">
+          <h3 class="h3 section-title" data-i18n="about.serviceTitle">What I'm Doing</h3>
 
-            <h3>AI & Data</h3>
-            <ul>
-                <li>SQL</li>
-            </ul>
-
-            <h3>Tools</h3>
-            <ul>
-                <li>Git, GitHub</li>
-                <li>VS Code</li>
-                <li>Figma</li>
-            </ul>
-        </section>
-
-        <section id="projects">
-            <h2>3. ผลงานที่ผ่านมา (Projects / Portfolio)</h2>
-            
-            <div class="project">
-                <img src="RobloxRE.png" alt="Map Roblox" class="pic">
-                <h4>🤖 Roblox RE4 intro</h4>
-                <p>
-                    (คำอธิบาย) : โปรเจกต์ เกม Roblox ที 
+          <ul class="service-grid">
+            <li class="service-card">
+              <div class="service-icon">
+                <ion-icon name="code-slash-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="h4 service-item-title" data-i18n="services.fullstack.title">Full-Stack Web Development</h4>
+                <p class="service-item-text" data-i18n="services.fullstack.desc">
+                  Building responsive, end-to-end web apps using Next.js, React, TypeScript, Tailwind CSS, and Node.js (Express).
                 </p>
-                </div>
+              </div>
+            </li>
 
-            </section>
+            <li class="service-card">
+              <div class="service-icon">
+                <ion-icon name="server-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="h4 service-item-title" data-i18n="services.backend.title">Backend, Auth &amp; Databases</h4>
+                <p class="service-item-text" data-i18n="services.backend.desc">
+                  Designing MySQL schemas, JWT authentication, multi-role permissions, rate limiting, and Docker Compose deployments.
+                </p>
+              </div>
+            </li>
 
-        <section id="education">
-            <h2>4. การศึกษา (Education)</h2>
-            <ul>
-                <li>
-                    <strong>อนุบาล-ประถมศึกษาตอนต้น</strong>: จบการศึกษาระดับประถมศึกษาตอนต้น
-                    จากโรงเรียนโรงเรียนธัมมสิริศึกษาสัตหีบ จังหวัดชลบุรี
-                </li>
+            <li class="service-card">
+              <div class="service-icon">
+                <ion-icon name="sparkles-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="h4 service-item-title" data-i18n="services.ai.title">AI &amp; Workflow Automation</h4>
+                <p class="service-item-text" data-i18n="services.ai.desc">
+                  Exploring computer vision (AI Hand Pose) and teaching AI chatbot automation workshops for local communities.
+                </p>
+              </div>
+            </li>
 
-                <li>
-                    <strong>ประถมศึกษาตอนปลาย</strong>: จบการศึกษาระดับประถมศึกษาตอนปลาย
-                    จากโรงเรียนจุมพลโพนพิสัย จังหวัดหนองคาย
-                </li>
-
-                <li>
-                    <strong>มัธยมศึกษา</strong>: จบการศึกษาระดับมัธยมศึกษาตอนปลาย
-                    จากโรงเรียนชุมพลโพนพิสัย จังหวัดหนองคาย
-                </li>
-                
-                <li>
-                    <strong>ปัจจุบัน</strong>: ปริญญาตรี, คณะวิทยาศาสตร์ สาขาวิทยาการคอมพิวเตอร์,
-                    มหาวิทยาลัยราชภัฏอุดรธานี
-                </li>
-                </ul>
+            <li class="service-card">
+              <div class="service-icon">
+                <ion-icon name="game-controller-outline"></ion-icon>
+              </div>
+              <div>
+                <h4 class="h4 service-item-title" data-i18n="services.game.title">Interactive &amp; Game Dev</h4>
+                <p class="service-item-text" data-i18n="services.game.desc">
+                  Creating interactive 3D worlds in Roblox Studio (Lua) and instructing students in game development workshops.
+                </p>
+              </div>
+            </li>
+          </ul>
         </section>
 
-        <section id="activities">
-            <h2>5. กิจกรรมและผลงานอื่นๆ (Activities / Achievements)</h2>
-            <ul>
-                <div class="project">
-                <img src="cert-b1-25oct2025_183.png" alt="Map Roblox" class="pic">
-                <h4>- ผ่านสอบวัดระดับภาษาอังกฤษ</h4>
-                
-                <div class="project">
-                <img src="CSITCamp2025.jpg" alt="Map Roblox" class="pic">
-                <h4>- วิทยากร CampCsit รร.สุวรรณคูหา</h4>
+        <!-- Awards & Activities -->
+        <section class="section-block">
+          <h3 class="h3 section-title" data-i18n="awards.title">Awards &amp; Activities</h3>
 
-                </div>
-                </ul>
+          <ul class="cards-grid">
+            <li class="highlight-card">
+              <div class="highlight-badge">
+                <ion-icon name="trophy-outline"></ion-icon>
+                <span>2026</span>
+              </div>
+              <h4 class="h4 highlight-title" data-i18n="awards.icpc.title">ICPC Thailand National Contest 2026</h4>
+              <p class="highlight-desc" data-i18n="awards.icpc.desc">
+                Competed as Team SamGour in algorithmic problem solving at the national collegiate programming level.
+              </p>
+            </li>
+
+            <li class="highlight-card">
+              <div class="highlight-badge">
+                <ion-icon name="medal-outline"></ion-icon>
+                <span>2024</span>
+              </div>
+              <h4 class="h4 highlight-title" data-i18n="awards.handpose.title">First Prize — AI Hand Pose</h4>
+              <p class="highlight-desc" data-i18n="awards.handpose.desc">
+                Won First Prize at the Student Symposium on Computer Science and Information Technology.
+              </p>
+            </li>
+
+            <li class="highlight-card clickable" data-modal-trigger data-modal-img="./assets/images/CSITCamp2025.jpg" data-modal-title-key="awards.camp.title" data-modal-desc-key="awards.camp.desc">
+              <div class="highlight-badge">
+                <ion-icon name="people-outline"></ion-icon>
+                <span>2025</span>
+              </div>
+              <h4 class="h4 highlight-title" data-i18n="awards.camp.title">Workshop Instructor — CSIT &amp; Roblox</h4>
+              <p class="highlight-desc" data-i18n="awards.camp.desc">
+                Taught students to build worlds and games with Roblox Studio at Phon Sawan Rajabhat School &amp; CSIT Camp.
+              </p>
+              <span class="view-photo-hint">
+                <ion-icon name="image-outline"></ion-icon>
+                <span data-i18n="common.viewPhoto">View Photo</span>
+              </span>
+            </li>
+          </ul>
         </section>
 
-        <section id="contact">
-            <h2>6. ติดต่อ (Contact)</h2>
-            <ul>
-                <li><strong>Email</strong>: phacharaphol09052548@gmail.com</li>
-                <li><strong>GitHub</strong>: <a href="https://github.com/tkklaaaa" target="_blank">github.com/tkklaaaa</a></li>
-                <li><strong>Facebook</strong>: <a href="https://www.facebook.com/phacharaphol.kla" target="_blank">phacharaphol.kla</a></li>
-                <li><strong>ที่อยู่</strong>: 524/1 หมู่ 15 บ้านสามพร้าว ตำบลสามพร้าว อำเภอเมือง จังหวัดอุดรธานี 41000</li>
-            </ul>
+        <!-- Certificates -->
+        <section class="section-block">
+          <h3 class="h3 section-title" data-i18n="certs.title">Certificates</h3>
+
+          <ul class="cards-grid">
+            <li class="highlight-card">
+              <div class="highlight-badge">
+                <ion-icon name="ribbon-outline"></ion-icon>
+                <span>2025</span>
+              </div>
+              <h4 class="h4 highlight-title" data-i18n="certs.agoda.title">Agoda Tech Camp Day</h4>
+              <p class="highlight-desc" data-i18n="certs.agoda.desc">Attended Agoda Tech Camp Day (2025), gaining insights into large-scale software engineering.</p>
+            </li>
+
+            <li class="highlight-card clickable" data-modal-trigger data-modal-img="./assets/images/cert-b1-25oct2025_183.png" data-modal-title-key="certs.b1.title" data-modal-desc-key="certs.b1.desc">
+              <div class="highlight-badge">
+                <ion-icon name="document-text-outline"></ion-icon>
+                <span>2025</span>
+              </div>
+              <h4 class="h4 highlight-title" data-i18n="certs.b1.title">B1 Intermediate English Level</h4>
+              <p class="highlight-desc" data-i18n="certs.b1.desc">Certified B1 Intermediate English proficiency by Udon Thani Rajabhat University.</p>
+              <span class="view-photo-hint">
+                <ion-icon name="image-outline"></ion-icon>
+                <span data-i18n="common.viewCert">View Certificate</span>
+              </span>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- ==================== RESUME ==================== -->
+      <article class="page" data-page="resume">
+        <header class="page-header">
+          <h2 class="h2 article-title" data-i18n="resume.title">Resume</h2>
+        </header>
+
+        <!-- Education -->
+        <section class="timeline-section">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3" data-i18n="resume.educationTitle">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="edu.udru.school">Udon Thani Rajabhat University</h4>
+              <span class="timeline-period" data-i18n="edu.udru.period">2024 – 2027 (Expected) · GPA 3.77</span>
+              <p class="timeline-text" data-i18n="edu.udru.degree">
+                B.Sc. in Computer Science — Relevant coursework: Data Structures, Algorithms, Database Systems, Software Engineering, Web Programming.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="edu.highschool.school">Chumphon Phonphisai School</h4>
+              <span class="timeline-period" data-i18n="edu.highschool.period">2020 – 2022</span>
+              <p class="timeline-text" data-i18n="edu.highschool.degree">
+                Upper Secondary Education — Science, Mathematics, Technology and Environment (SMTE) Track.
+              </p>
+            </li>
+          </ol>
         </section>
 
-        <section id="career">
-            <h2>7. องค์ประกอบเสริม (Career Interest)</h2>
-            <p>
-                เป้าหมายในอนาคตของผมคือการได้ทำงานในตำแหน่ง Data Analyst หรือ Web Developer และ Game development
-                และสนใจหาประสบการณ์ฝึกงานที่เกี่ยวข้องกับการเขียนเกม
-            </p>
+        <!-- Experience & Activities -->
+        <section class="timeline-section">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3" data-i18n="resume.experienceTitle">Experience &amp; Activities</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="exp.chatbot.title">Workshop Instructor — AI Chatbot Automation</h4>
+              <span class="timeline-period" data-i18n="exp.chatbot.period">14 – 15 November 2026 · On-site Course</span>
+              <p class="timeline-text" data-i18n="exp.chatbot.desc">
+                Taught AI chatbot concepts and practical workflow automation to the local community.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="exp.roblox.title">Workshop Instructor — Roblox Studio</h4>
+              <span class="timeline-period" data-i18n="exp.roblox.period">7 September 2025 · Phon Sawan Rajabhat School, Nakhon Phanom</span>
+              <p class="timeline-text" data-i18n="exp.roblox.desc">
+                Instructed students on designing 3D worlds and building interactive games using Roblox Studio.
+              </p>
+            </li>
+          </ol>
         </section>
 
-    </div> <footer>
-        <p>&copy; 2025 นายพชรพล ชนประทาน</p>
-    </footer>
+        <!-- Technical Skills -->
+        <section class="skills-section">
+          <h3 class="h3 section-title" data-i18n="resume.skillsTitle">Technical Skills</h3>
 
+          <div class="skills-groups">
+            <div class="skill-group">
+              <h4 class="skill-group-title" data-i18n="skills.programming">Programming</h4>
+              <div class="tag-list">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">Lua</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4 class="skill-group-title" data-i18n="skills.frontend">Frontend</h4>
+              <div class="tag-list">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4 class="skill-group-title" data-i18n="skills.backendDb">Backend &amp; Database</h4>
+              <div class="tag-list">
+                <span class="tech-tag">Node.js (Express)</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">JWT Auth</span>
+                <span class="tech-tag">REST API</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4 class="skill-group-title" data-i18n="skills.tools">Tools &amp; DevOps</h4>
+              <div class="tag-list">
+                <span class="tech-tag">Git</span>
+                <span class="tech-tag">GitHub</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Docker Compose</span>
+                <span class="tech-tag">VS Code</span>
+                <span class="tech-tag">Roblox Studio</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- ==================== PORTFOLIO ==================== -->
+      <article class="page" data-page="portfolio">
+        <header class="page-header">
+          <h2 class="h2 article-title" data-i18n="portfolio.title">Portfolio</h2>
+        </header>
+
+        <ul class="filter-list">
+          <li>
+            <button class="filter-btn active" data-filter-btn="all" data-i18n="portfolio.filter.all">All</button>
+          </li>
+          <li>
+            <button class="filter-btn" data-filter-btn="web" data-i18n="portfolio.filter.web">Full-Stack Web</button>
+          </li>
+          <li>
+            <button class="filter-btn" data-filter-btn="game" data-i18n="portfolio.filter.game">Game Dev</button>
+          </li>
+        </ul>
+
+        <ul class="project-list">
+          <!-- Featured Project: Model-fix-poor -->
+          <li class="project-card featured active" data-filter-item data-category="web">
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-tag" data-i18n="portfolio.featured">Featured Full-Stack Project</span>
+                <a href="https://github.com/tkklaaaa/Model-fix-poor" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                  <ion-icon name="logo-github"></ion-icon>
+                  <span>GitHub</span>
+                  <ion-icon name="open-outline"></ion-icon>
+                </a>
+              </div>
+
+              <h3 class="h3 project-title" data-i18n="projects.modelfixpoor.title">Model-fix-poor</h3>
+              <p class="project-summary" data-i18n="projects.modelfixpoor.summary">
+                Full-stack web application for managing poverty data, household income, key indicators, and district-level project budgets.
+              </p>
+
+              <ul class="project-bullets">
+                <li data-i18n="projects.modelfixpoor.b1">Designed a 3-role permission system (Admin, Provider, Public) with JWT authentication, session management, and rate limiting.</li>
+                <li data-i18n="projects.modelfixpoor.b2">Built an interactive statistics dashboard with ApexCharts, activity/plan management, and Excel report export (ExcelJS).</li>
+                <li data-i18n="projects.modelfixpoor.b3">Managed relational MySQL database and containerized the entire stack with Docker &amp; Docker Compose.</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">ApexCharts</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- Project 2: Roblox RE4 Intro -->
+          <li class="project-card active" data-filter-item data-category="game">
+            <figure class="project-img clickable" data-modal-trigger data-modal-img="./assets/images/RobloxRE.png" data-modal-title-key="projects.roblox.title" data-modal-desc-key="projects.roblox.summary">
+              <img src="./assets/images/RobloxRE.png" alt="Roblox RE4 Intro" loading="lazy">
+              <div class="project-img-overlay">
+                <ion-icon name="eye-outline"></ion-icon>
+              </div>
+            </figure>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-tag" data-i18n="portfolio.filter.game">Game Dev</span>
+              </div>
+              <h3 class="h3 project-title" data-i18n="projects.roblox.title">Roblox RE4 Intro</h3>
+              <p class="project-summary" data-i18n="projects.roblox.summary">
+                Interactive 3D scene and intro sequence built in Roblox Studio with custom scripting and atmospheric lighting.
+              </p>
+              <div class="tag-list">
+                <span class="tech-tag">Roblox Studio</span>
+                <span class="tech-tag">Lua</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </article>
+
+      <!-- ==================== CONTACT ==================== -->
+      <article class="page" data-page="contact">
+        <header class="page-header">
+          <h2 class="h2 article-title" data-i18n="contact.title">Contact</h2>
+        </header>
+
+        <section class="mapbox">
+          <iframe
+            title="Location Map — Phon Phisai, Nong Khai"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60824.8!2d103.05!3d18.02!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31243b0b8e5e6d8b%3A0x40469a4a82a10c0!2sPhon%20Phisai%20District%2C%20Nong%20Khai!5e0!3m2!1sen!2sth!4v1700000000000"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <section class="contact-cards">
+          <a href="mailto:phacharaphol09052548@gmail.com" class="contact-action-card">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div>
+              <p class="contact-title" data-i18n="sidebar.email">Email</p>
+              <p class="contact-action-val">phacharaphol09052548@gmail.com</p>
+            </div>
+          </a>
+
+          <a href="tel:+66952826747" class="contact-action-card">
+            <div class="icon-box">
+              <ion-icon name="call-outline"></ion-icon>
+            </div>
+            <div>
+              <p class="contact-title" data-i18n="sidebar.phone">Phone</p>
+              <p class="contact-action-val">095-282-6747</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/tkklaaaa" target="_blank" rel="noopener noreferrer" class="contact-action-card">
+            <div class="icon-box">
+              <ion-icon name="logo-github"></ion-icon>
+            </div>
+            <div>
+              <p class="contact-title">GitHub</p>
+              <p class="contact-action-val">github.com/tkklaaaa</p>
+            </div>
+          </a>
+
+          <a href="https://www.facebook.com/phacharaphol.kla" target="_blank" rel="noopener noreferrer" class="contact-action-card">
+            <div class="icon-box">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </div>
+            <div>
+              <p class="contact-title">Facebook</p>
+              <p class="contact-action-val">phacharaphol.kla</p>
+            </div>
+          </a>
+        </section>
+
+        <section class="contact-form-section">
+          <h3 class="h3 section-title" data-i18n="contact.formTitle">Send a Message</h3>
+          <form class="contact-form" data-contact-form>
+            <div class="input-row">
+              <input type="text" name="fullname" class="form-input" placeholder="Your Name" data-i18n-placeholder="contact.fullnamePlaceholder" required>
+              <input type="email" name="email" class="form-input" placeholder="Email Address" data-i18n-placeholder="contact.emailPlaceholder" required>
+            </div>
+            <textarea name="message" class="form-input" rows="4" placeholder="Your Message" data-i18n-placeholder="contact.messagePlaceholder" required></textarea>
+            <button type="submit" class="form-btn">
+              <ion-icon name="paper-plane-outline"></ion-icon>
+              <span data-i18n="contact.sendMessage">Send Message</span>
+            </button>
+          </form>
+        </section>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="modal-container" data-modal-container aria-hidden="true">
+    <div class="modal-overlay" data-modal-overlay></div>
+    <section class="modal-dialog glass-card" role="dialog" aria-modal="true">
+      <button class="modal-close-btn" data-modal-close aria-label="Close">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+      <figure class="modal-figure">
+        <img src="" alt="" data-modal-img>
+      </figure>
+      <div class="modal-body">
+        <h4 class="h3 modal-title" data-modal-title></h4>
+        <p class="modal-desc" data-modal-desc></p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./assets/js/i18n.js"></script>
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
 
 </html>

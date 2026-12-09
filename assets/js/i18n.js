@@ -1,0 +1,195 @@
+const TRANSLATIONS = {
+  en: {
+    "profile.name": "Phacharaphol Chonpratan",
+    "profile.role": "Software Developer (Intern)",
+    "profile.uni": "CS @ UDRU · GPA 3.77",
+    "profile.location": "Chumchang, Phon Phisai, Nong Khai",
+    "profile.languages": "Thai (Native), English (B1)",
+
+    "sidebar.showContacts": "Show Contacts",
+    "sidebar.hideContacts": "Hide Contacts",
+    "sidebar.email": "Email",
+    "sidebar.phone": "Phone",
+    "sidebar.location": "Location",
+    "sidebar.languages": "Languages",
+
+    "nav.about": "About",
+    "nav.resume": "Resume",
+    "nav.portfolio": "Portfolio",
+    "nav.contact": "Contact",
+
+    "about.title": "About Me",
+    "about.intro1": "Third-year Computer Science student at Udon Thani Rajabhat University (GPA 3.77), seeking a Software Engineering internship. Experienced in building full-stack web applications with React, Next.js, Node.js (Express), and MySQL.",
+    "about.intro2": "Passionate about clean architecture, role-based security, data visualization, and containerization with Docker—ready to learn and collaborate professionally with an engineering team.",
+    "about.serviceTitle": "What I'm Doing",
+
+    "services.fullstack.title": "Full-Stack Web Development",
+    "services.fullstack.desc": "Building responsive, end-to-end web apps using Next.js, React, TypeScript, Tailwind CSS, and Node.js (Express).",
+    "services.backend.title": "Backend, Auth & Databases",
+    "services.backend.desc": "Designing MySQL schemas, JWT authentication, multi-role permissions, rate limiting, and Docker Compose deployments.",
+    "services.ai.title": "AI & Workflow Automation",
+    "services.ai.desc": "Exploring computer vision (AI Hand Pose) and teaching AI chatbot automation workshops for local communities.",
+    "services.game.title": "Interactive & Game Dev",
+    "services.game.desc": "Creating interactive 3D worlds in Roblox Studio (Lua) and instructing students in game development workshops.",
+
+    "awards.title": "Awards & Activities",
+    "awards.icpc.title": "ICPC Thailand National Contest 2026",
+    "awards.icpc.desc": "Competed as Team SamGour in algorithmic problem solving at the national collegiate programming level.",
+    "awards.handpose.title": "First Prize — AI Hand Pose",
+    "awards.handpose.desc": "Won First Prize at the Student Symposium on Computer Science and Information Technology (2024).",
+    "awards.camp.title": "Workshop Instructor — CSIT & Roblox",
+    "awards.camp.desc": "Taught students to build worlds and games with Roblox Studio at Phon Sawan Rajabhat School & CSIT Camp.",
+
+    "certs.title": "Certificates",
+    "certs.agoda.title": "Agoda Tech Camp Day",
+    "certs.agoda.desc": "Attended Agoda Tech Camp Day (2025), gaining insights into large-scale software engineering.",
+    "certs.b1.title": "B1 Intermediate English Level",
+    "certs.b1.desc": "Certified B1 Intermediate English proficiency by Udon Thani Rajabhat University (2025).",
+
+    "common.viewPhoto": "View Photo",
+    "common.viewCert": "View Certificate",
+
+    "resume.title": "Resume",
+    "resume.educationTitle": "Education",
+    "resume.experienceTitle": "Experience & Activities",
+    "resume.skillsTitle": "Technical Skills",
+
+    "edu.udru.school": "Udon Thani Rajabhat University",
+    "edu.udru.period": "2024 – 2027 (Expected) · GPA 3.77",
+    "edu.udru.degree": "B.Sc. in Computer Science — Relevant coursework: Data Structures, Algorithms, Database Systems, Software Engineering, Web Programming.",
+    "edu.highschool.school": "Chumphon Phonphisai School",
+    "edu.highschool.period": "2020 – 2022",
+    "edu.highschool.degree": "Upper Secondary Education — Science, Mathematics, Technology and Environment (SMTE) Track.",
+
+    "exp.chatbot.title": "Workshop Instructor — AI Chatbot Automation",
+    "exp.chatbot.period": "14 – 15 November 2026 · On-site Course",
+    "exp.chatbot.desc": "Taught AI chatbot concepts and practical workflow automation to the local community.",
+    "exp.roblox.title": "Workshop Instructor — Roblox Studio",
+    "exp.roblox.period": "7 September 2025 · Phon Sawan Rajabhat School, Nakhon Phanom",
+    "exp.roblox.desc": "Instructed students on designing 3D worlds and building interactive games using Roblox Studio.",
+
+    "skills.programming": "Programming",
+    "skills.frontend": "Frontend",
+    "skills.backendDb": "Backend & Database",
+    "skills.tools": "Tools & DevOps",
+
+    "portfolio.title": "Portfolio",
+    "portfolio.filter.all": "All",
+    "portfolio.filter.web": "Full-Stack Web",
+    "portfolio.filter.game": "Game Dev",
+    "portfolio.featured": "Featured Full-Stack Project",
+
+    "projects.modelfixpoor.title": "Model-fix-poor",
+    "projects.modelfixpoor.summary": "Full-stack web application for managing poverty data, household income, key indicators, and district-level project budgets.",
+    "projects.modelfixpoor.b1": "Designed a 3-role permission system (Admin, Provider, Public) with JWT authentication, session management, and rate limiting.",
+    "projects.modelfixpoor.b2": "Built an interactive statistics dashboard with ApexCharts, activity/plan management, and Excel report export (ExcelJS).",
+    "projects.modelfixpoor.b3": "Managed relational MySQL database and containerized the entire stack with Docker & Docker Compose.",
+
+    "projects.roblox.title": "Roblox RE4 Intro",
+    "projects.roblox.summary": "Interactive 3D scene and intro sequence built in Roblox Studio with custom Lua scripting and atmospheric lighting.",
+
+    "contact.title": "Contact",
+    "contact.formTitle": "Send a Message",
+    "contact.fullnamePlaceholder": "Your Name",
+    "contact.emailPlaceholder": "Email Address",
+    "contact.messagePlaceholder": "Your Message",
+    "contact.sendMessage": "Send Message"
+  },
+
+  th: {
+    "profile.name": "พชรพล ชนประทาน",
+    "profile.role": "Software Developer (ฝึกงาน)",
+    "profile.uni": "วิทยาการคอมพิวเตอร์ มรภ.อุดรฯ · เกรด 3.77",
+    "profile.location": "ต.ชุมช้าง อ.โพนพิสัย จ.หนองคาย",
+    "profile.languages": "ไทย (ภาษาแม่), อังกฤษ (B1)",
+
+    "sidebar.showContacts": "ดูข้อมูลติดต่อ",
+    "sidebar.hideContacts": "ซ่อนข้อมูลติดต่อ",
+    "sidebar.email": "อีเมล",
+    "sidebar.phone": "โทรศัพท์",
+    "sidebar.location": "ที่อยู่",
+    "sidebar.languages": "ภาษา",
+
+    "nav.about": "เกี่ยวกับ",
+    "nav.resume": "เรซูเม่",
+    "nav.portfolio": "ผลงาน",
+    "nav.contact": "ติดต่อ",
+
+    "about.title": "เกี่ยวกับฉัน",
+    "about.intro1": "นักศึกษาชั้นปีที่ 3 สาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏอุดรธานี (เกรดเฉลี่ย 3.77) ต้องการฝึกงานในตำแหน่ง Software Engineer มีประสบการณ์พัฒนาเว็บแอปพลิเคชันแบบ Full-stack ด้วย React, Next.js, Node.js (Express) และ MySQL",
+    "about.intro2": "สนใจการออกแบบสถาปัตยกรรมซอฟต์แวร์ ระบบสิทธิ์ผู้ใช้ การแสดงผลข้อมูลเชิงสถิติ และการใช้ Docker พร้อมเรียนรู้และทำงานร่วมกับทีมพัฒนาอย่างมืออาชีพ",
+    "about.serviceTitle": "ความถนัดและสิ่งที่ทำ",
+
+    "services.fullstack.title": "พัฒนาเว็บแบบ Full-Stack",
+    "services.fullstack.desc": "พัฒนาเว็บแอปพลิเคชันครบวงจรด้วย Next.js, React, TypeScript, Tailwind CSS และ Node.js (Express)",
+    "services.backend.title": "Backend, ความปลอดภัย & ฐานข้อมูล",
+    "services.backend.desc": "ออกแบบฐานข้อมูล MySQL, ระบบยืนยันตัวตน JWT, สิทธิ์ผู้ใช้หลายระดับ, Rate Limiting และ Docker Compose",
+    "services.ai.title": "AI และระบบอัตโนมัติ",
+    "services.ai.desc": "พัฒนาโปรเจกต์ Computer Vision (AI Hand Pose) และเป็นวิทยากรถ่ายทอดความรู้ AI Chatbot & Automation ให้ชุมชน",
+    "services.game.title": "พัฒนาเกมและสื่ออินเทอร์แอคทีฟ",
+    "services.game.desc": "สร้างโลก 3 มิติและเกมใน Roblox Studio (Lua) พร้อมประสบการณ์เป็นวิทยากรสอนนักเรียนสร้างเกม",
+
+    "awards.title": "รางวัลและกิจกรรม",
+    "awards.icpc.title": "ICPC Thailand National Contest 2026",
+    "awards.icpc.desc": "เข้าร่วมการแข่งขันเขียนโปรแกรมระดับอุดมศึกษาแห่งชาติ ในนามทีม SamGour (2569)",
+    "awards.handpose.title": "รางวัลชนะเลิศ — AI Hand Pose",
+    "awards.handpose.desc": "รางวัลชนะเลิศการแข่งขันในงาน Student Symposium on Computer Science and Information Technology (2567)",
+    "awards.camp.title": "วิทยากรอบรม — CSIT & Roblox Studio",
+    "awards.camp.desc": "สอนนักเรียนสร้างโลกและเกมด้วย Roblox Studio ณ โรงเรียนโพนสวรรค์ราษฎร์พัฒนา และค่าย CSIT Camp",
+
+    "certs.title": "ใบรับรอง",
+    "certs.agoda.title": "เข้าร่วม Agoda Tech Camp Day",
+    "certs.agoda.desc": "เข้าร่วมกิจกรรม Agoda Tech Camp Day (2568) เรียนรู้กระบวนการวิศวกรรมซอฟต์แวร์ระดับองค์กร",
+    "certs.b1.title": "B1 Intermediate English Level",
+    "certs.b1.desc": "ผ่านการทดสอบวัดระดับภาษาอังกฤษระดับ B1 จากมหาวิทยาลัยราชภัฏอุดรธานี (2568)",
+
+    "common.viewPhoto": "ดูรูปภาพ",
+    "common.viewCert": "ดูใบรับรอง",
+
+    "resume.title": "เรซูเม่",
+    "resume.educationTitle": "ประวัติการศึกษา",
+    "resume.experienceTitle": "ประสบการณ์และกิจกรรม",
+    "resume.skillsTitle": "ทักษะด้านเทคนิค",
+
+    "edu.udru.school": "มหาวิทยาลัยราชภัฏอุดรธานี",
+    "edu.udru.period": "2567 – 2570 (คาดว่าจะจบ) · เกรดเฉลี่ย 3.77",
+    "edu.udru.degree": "วิทยาศาสตรบัณฑิต สาขาวิทยาการคอมพิวเตอร์ — รายวิชาที่เกี่ยวข้อง: โครงสร้างข้อมูล, อัลกอริทึม, ระบบฐานข้อมูล, วิศวกรรมซอฟต์แวร์, การเขียนโปรแกรมเว็บ",
+    "edu.highschool.school": "โรงเรียนชุมพลโพนพิสัย",
+    "edu.highschool.period": "2563 – 2565",
+    "edu.highschool.degree": "มัธยมศึกษาตอนปลาย — สายการเรียน SMTE (วิทยาศาสตร์ คณิตศาสตร์ เทคโนโลยี และสิ่งแวดล้อม)",
+
+    "exp.chatbot.title": "วิทยากรอบรม — AI Chatbot Automation",
+    "exp.chatbot.period": "14 – 15 พฤศจิกายน 2569 · อบรมออนไซต์",
+    "exp.chatbot.desc": "ถ่ายทอดความรู้ด้าน AI Chatbot และระบบ Automation เพื่อการประยุกต์ใช้ในท้องถิ่น",
+    "exp.roblox.title": "วิทยากรอบรม — Roblox Studio",
+    "exp.roblox.period": "7 กันยายน 2568 · โรงเรียนโพนสวรรค์ราษฎร์พัฒนา จ.นครพนม",
+    "exp.roblox.desc": "สอนนักเรียนออกแบบโลก 3 มิติและพัฒนาเกมด้วย Roblox Studio",
+
+    "skills.programming": "ภาษาโปรแกรม",
+    "skills.frontend": "Frontend",
+    "skills.backendDb": "Backend และฐานข้อมูล",
+    "skills.tools": "เครื่องมือ & DevOps",
+
+    "portfolio.title": "ผลงานและโปรเจกต์",
+    "portfolio.filter.all": "ทั้งหมด",
+    "portfolio.filter.web": "Full-Stack Web",
+    "portfolio.filter.game": "พัฒนาเกม",
+    "portfolio.featured": "โปรเจกต์หลัก Full-Stack",
+
+    "projects.modelfixpoor.title": "โมเดลแก้จน (Model-fix-poor)",
+    "projects.modelfixpoor.summary": "เว็บแอปพลิเคชันแบบ Full-stack สำหรับบริหารจัดการข้อมูลความยากจน รายได้ครัวเรือน ตัวชี้วัด และงบประมาณโครงการระดับตำบล",
+    "projects.modelfixpoor.b1": "ออกแบบระบบสิทธิ์ผู้ใช้ 3 ระดับ (Admin, Provider, Public) พร้อมระบบยืนยันตัวตน JWT, Session Management และ Rate Limiting ป้องกันการล็อกอินผิดพลาด",
+    "projects.modelfixpoor.b2": "สร้าง Dashboard แสดงผลข้อมูลเชิงสถิติด้วย ApexCharts รองรับการจัดการแผนงาน/กิจกรรม และส่งออกรายงานเป็นไฟล์ Excel (ExcelJS)",
+    "projects.modelfixpoor.b3": "จัดการฐานข้อมูล MySQL และทำ Containerize ระบบทั้งหมดด้วย Docker และ Docker Compose",
+
+    "projects.roblox.title": "Roblox RE4 Intro",
+    "projects.roblox.summary": "โปรเจกต์ฉากเปิดและเกมอินเทอร์แอคทีฟใน Roblox Studio พร้อมระบบสคริปต์ Lua และการจัดแสงบรรยากาศ",
+
+    "contact.title": "ติดต่อ",
+    "contact.formTitle": "ส่งข้อความถึงฉัน",
+    "contact.fullnamePlaceholder": "ชื่อของคุณ",
+    "contact.emailPlaceholder": "อีเมลติดต่อกลับ",
+    "contact.messagePlaceholder": "ข้อความของคุณ",
+    "contact.sendMessage": "ส่งข้อความ"
+  }
+};
